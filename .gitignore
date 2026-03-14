@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+target/
+**/target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Environment files with secrets
+.env.local
+**/.env.local
+.env.*.local
+**/.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.m2/
+
+# pnpm
+.pnpm-store/
