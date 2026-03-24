@@ -7,6 +7,7 @@ export {}
 
 declare module 'vue' {
   export interface GlobalComponents {
+    _tmp_6244_dc37a871f9c2e97799b881a59deae54e: typeof import('./../../_tmp_6244_dc37a871f9c2e97799b881a59deae54e')['default']
     AppLinkInput: typeof import('./../components/AppLinkInput/index.vue')['default']
     AppLinkSelectDialog: typeof import('./../components/AppLinkInput/AppLinkSelectDialog.vue')['default']
     'AutoImports.d': typeof import('./auto-imports.d.ts')['default']
